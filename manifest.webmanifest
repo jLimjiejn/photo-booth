@@ -1,1 +1,1 @@
-{"name": "2025 ESOP Photo Booth", "short_name": "ESOP Booth", "start_url": "index.html", "scope": "./", "display": "standalone", "background_color": "#040919", "theme_color": "#040919", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Snap Wish Photo Booth", "short_name": "Snap Wish", "start_url": "index.html", "scope": "./", "display": "standalone", "background_color": "#040919", "theme_color": "#040919", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}

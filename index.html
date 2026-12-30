@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="ESOP Booth">
+<meta name="apple-mobile-web-app-title" content="Snap Wish">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="theme-color" content="#040919">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<title>2025 ESOP Photo Booth</title>
-<meta name="claude:search" content="2025 ESOP Photo Booth. Take 8 webcam shots, pick 4 and make a vertical four-cut photo strip with Christmas, New Year 2027, black or white frames, color or black and white, saved as PNG.">
+<title>Snap Wish Photo Booth</title>
+<meta name="claude:search" content="Snap Wish Photo Booth. Take 8 webcam shots, pick 4 and make a vertical four-cut photo strip with Christmas, New Year 2027, black or white frames, color or black and white, saved as PNG.">
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@800&family=EB+Garamond:wght@500;700&family=Gowun+Batang&family=Shippori+Mincho&family=Noto+Sans:wght@500;800&family=Noto+Sans+KR:wght@500;800&family=Noto+Sans+JP:wght@800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0f261e;--fg:#f4efe4;--card:#173429;--line:#3d5c4f;--accent:#b5283a;--soft:#bccbc3;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -81,12 +81,12 @@ button,.file{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 </head>
 <body>
 <main>
-<button id="logo" class="logo" hidden>2025 ESOP Photo Booth</button>
+<button id="logo" class="logo" hidden>Snap Wish Photo Booth</button>
 <section id="home" class="on">
   <canvas id="sky" aria-hidden="true"></canvas>
   <canvas id="snow" aria-hidden="true"></canvas>
   <canvas id="fx" aria-hidden="true"></canvas>
-  <h1><i class="jp" role="img" aria-label="Japan"></i> 2025 ESOP<br>Photo Booth <i class="jp" role="img" aria-label="Japan"></i></h1>
+  <h1><i class="jp" role="img" aria-label="Japan"></i> Snap Wish<br>Photo Booth <i class="jp" role="img" aria-label="Japan"></i></h1>
   <div id="flags" role="img" aria-label="Flags of South Korea, France, Russia and Sri Lanka"></div>
   <div id="peek"><canvas id="tree" width="600" height="700" role="img" aria-label="Decorated Christmas tree with lights, red ornaments and a four-cut photo of cute characters hanging on it"></canvas></div>
   <p>Take 8 photos and pick your 4 favorites.<br>Then hang your photo strip on our Christmas tree!</p>
@@ -724,7 +724,7 @@ function card(cv,n){cv.width=120;cv.height=390;const c=cv.getContext('2d');
   c.fillStyle=bg;c.fillRect(0,0,120,390);c.strokeStyle='#e9c46a';c.lineWidth=6;c.strokeRect(3,3,114,384);
   for(let i=0;i<4;i++)c.drawImage(n?scenes[(i+n+2)%8]:toons[i],10,22+i*80,100,74);
   ['kr','fr','ru','lk'].forEach((k,i)=>flag(c,k,12+i*25,347,21));
-  c.fillStyle=ink;c.font='800 13px "Noto Sans",sans-serif';c.textAlign='center';c.fillText('2025 ESOP',60,378)}
+  c.fillStyle=ink;c.font='800 13px "Noto Sans",sans-serif';c.textAlign='center';c.fillText('Snap Wish',60,378)}
 const mini=document.createElement('canvas'),minis=[0,1,2,3].map(()=>document.createElement('canvas'));
 function makeMini(){card(mini,0);minis.forEach((m,i)=>card(m,i+1))}
 function ornament(c,img,x,y,w,h,a,s=1){
